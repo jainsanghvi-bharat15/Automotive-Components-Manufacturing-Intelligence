@@ -1,0 +1,47 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated data (retain folder structure)
+data/raw/*
+data/processed/*
+data/generated/*
+data/exports/*
+
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/generated/.gitkeep
+!data/exports/.gitkeep
+
+# Model files
+*.pkl
+*.joblib
+
+# Temporary files
+*.log
+*.tmp
+
+# Power BI temporary/backup files
+*.pbix.autorecover
